@@ -1,0 +1,4 @@
+python-telegram-bot==20.7
+Pillow==10.1.0
+httpx==0.25.1
+anyio==4.0.0
